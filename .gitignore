@@ -1,0 +1,16 @@
+*.png
+*.pdf
+
+*.o
+*.out
+*.exe
+a.out
+
+*.a
+*.so
+*.dll
+
+build/
+
+.vscode/
+.idea/
